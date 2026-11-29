@@ -34,7 +34,7 @@ public class SecurityConfig {
                     var config = new org.springframework.web.cors.CorsConfiguration();
 
                     config.setAllowedOrigins(
-                            java.util.List.of("https://learn-react-nine-ivory.vercel.app/")
+                            java.util.List.of("https://learn-react-nine-ivory.vercel.app","https://learn-react-nine-ivory.vercel.app/")
                     );
 
                     config.setAllowedMethods(
