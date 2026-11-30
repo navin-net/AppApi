@@ -36,7 +36,7 @@ public class SecurityConfig {
                     var config = new org.springframework.web.cors.CorsConfiguration();
 
                     config.setAllowedOrigins(
-                            java.util.List.of("https://learn-react.netnavin70.workers.dev/","http://localhost:5173/")
+                            java.util.List.of("https://learn-react-nine-ivory.vercel.app/","http://localhost:5173/")
                     );
 
                     config.setAllowedMethods(
