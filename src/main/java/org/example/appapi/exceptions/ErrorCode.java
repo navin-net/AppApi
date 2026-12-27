@@ -22,6 +22,7 @@ public enum ErrorCode {
     INVALID_CREDENTIALS(HttpStatus.UNAUTHORIZED, "INVALID_CREDENTIALS",
             "Invalid username or password", "ឈ្មោះអ្នកប្រើ ឬពាក្យសម្ងាត់មិនត្រឹមត្រូវ"),
 
+    TOO_MANY_REQUESTS(HttpStatus.TOO_MANY_REQUESTS,"","",""),
 
     NOT_FOUND(HttpStatus.NOT_FOUND, "NOT_FOUND",
             "Resource not found", "រកមិនឃើញទិន្នន័យ"),

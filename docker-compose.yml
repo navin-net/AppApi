@@ -1,12 +1,12 @@
 services:
   postgres:
-    image: postgres:17
+    image: postgres:14
     container_name: appapi-postgres
     restart: unless-stopped
     environment:
-      POSTGRES_USER: ${POSTGRES_USER:?Set POSTGRES_USER in .env}
-      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
-      POSTGRES_DB: ${POSTGRES_DB:?Set POSTGRES_DB in .env}
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: ${POSTGRES_DB}
     ports:
       - "127.0.0.1:5432:5432"
     volumes:
@@ -16,7 +16,6 @@ services:
       interval: 5s
       timeout: 5s
       retries: 10
-
   app:
     build: .
     container_name: appapi
@@ -43,6 +42,5 @@ services:
       SEED_OWNER_PASSWORD: ${SEED_OWNER_PASSWORD:-123}
     ports:
       - "127.0.0.1:8181:8181"
-
 volumes:
   postgres_data:
